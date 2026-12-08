@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # USEEIO State Models
 This repository provides code to use USEEIO State Models and the model specification/configuration files for generating USEEIO State Models. Like for other USEEIO family models, [useeior](https://github.com/USEPA/useeior) is the primary tool used to assemble the USEEIO State models.
 
